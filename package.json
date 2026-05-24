@@ -1,0 +1,21 @@
+{
+  "name": "mod-triage-bot",
+  "version": "0.0.1",
+  "description": "Reddit mod triage agent — auto-classifies mod queue items and drafts mod notes",
+  "license": "BSD-3-Clause",
+  "type": "module",
+  "private": true,
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "playtest": "devvit playtest"
+  },
+  "dependencies": {
+    "@devvit/public-api": "0.12.24"
+  },
+  "devDependencies": {
+    "@devvit/tsconfig": "0.12.24",
+    "typescript": "5.5.4"
+  }
+}
