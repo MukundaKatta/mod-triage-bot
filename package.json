@@ -9,6 +9,8 @@
   "scripts": {
     "build": "tsc",
     "typecheck": "tsc --noEmit",
+    "test": "node --test",
+    "test:watch": "node --test --watch",
     "playtest": "devvit playtest"
   },
   "dependencies": {

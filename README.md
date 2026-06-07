@@ -44,5 +44,16 @@ Built for the **Reddit Mod Tools Hackathon 2026** ($45K prize pool).
 src/
   classifier.ts   rule-based triage engine
   main.tsx        Devvit app (menu items + custom post)
+test/
+  classifier.test.ts   unit tests for the classifier
 devvit.yaml       app manifest
+```
+
+## Tests
+
+The classifier is pure and covered by unit tests that run on Node's built-in
+test runner (no extra dependencies):
+
+```
+npm test
 ```
