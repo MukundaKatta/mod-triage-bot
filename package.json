@@ -14,7 +14,7 @@
     "playtest": "devvit playtest"
   },
   "dependencies": {
-    "@devvit/public-api": "0.12.24"
+    "@devvit/public-api": "0.13.9"
   },
   "devDependencies": {
     "@devvit/tsconfig": "0.12.24",
