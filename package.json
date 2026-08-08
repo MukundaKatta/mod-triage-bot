@@ -17,7 +17,7 @@
     "@devvit/public-api": "0.12.24"
   },
   "devDependencies": {
-    "@devvit/tsconfig": "0.12.24",
+    "@devvit/tsconfig": "0.13.11",
     "typescript": "5.5.4"
   }
 }
